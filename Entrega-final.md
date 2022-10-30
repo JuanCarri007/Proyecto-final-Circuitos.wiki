@@ -20,6 +20,9 @@ Para la elaboración de la solución, se tuvo en cuenta los siguientes requerimi
 > 3. El sistema debe permitir al operario desactivar la alarma por medio de un interruptor de parada.
 > 4. El sistema debe tener su propia fuente de alimentación portátil con regulador de voltaje (Zener).
 > 5. Para la solución, el sistema debe emplear transistores, diodos (Leds, Zener) y elementos resistivos, no se permite el uso de circuitos integrados ni tarjetas con microcontroladores, ni dip switch.
+## Explicación de conceptos:
+* Diodo Zener: Implementado en la solución como regulador de voltaje.
+* Transistores:
 # Etapas de diseño de la solución
 # Diagrama del circuito electrónico implementado
 # Desarrollo e implementación del prototipo funcional
