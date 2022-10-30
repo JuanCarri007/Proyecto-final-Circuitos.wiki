@@ -8,6 +8,11 @@ La empresa Tanques Industriales S.A. quiere ofrecer a sus clientes tanques moder
 > 2. Llenado correcto.
 > 3. Llenado alto.
 > 4. Llenado muy alto.
+* Para el diseño se requieren unos indicadores que muestren el nivel del agua en el tanque:
+> 1. Amarillo.
+> 2. Verde.
+> 3. Rojo.
+* Al llegar al nivel 4 (Llenado muy alto), se va a activar un sistema de alarma sonora que avise al operario un posible desbordamiento de agua en el tanque, la cual se va a desactivar por medio de un interruptor de parada.
 ## Criterios de diseño
 # Etapas de diseño de la solución
 # Diagrama del circuito electrónico implementado
