@@ -21,8 +21,10 @@ Para la elaboración de la solución, se tuvieron en cuenta los siguientes reque
 > 4. El sistema debe tener su propia fuente de alimentación portátil con regulador de voltaje (Zener).
 > 5. Para la solución, el sistema debe emplear transistores, diodos (Leds, Zener) y elementos resistivos, no se permite el uso de circuitos integrados ni tarjetas con microcontroladores, ni dip switch.
 ## Explicación de conceptos:
-* Diodo Zener: Implementado en la solución como regulador de voltaje.
-* Transistores:
+### Diodo Zener 
+* Implementado en la solución como regulador de voltaje. Conocido como un diodo de ruptura. Dispositivo semiconductor altamente dopado (Ofrece poca resistencia al movimiento de la carga eléctrica), el cual permite que la corriente fluya tanto en dirección directa como inversa (En caso que el voltaje es mayor a la tensión de Zener o tensión de ruptura. Una vez se alcanza la tensión de ruptura empieza a conducir corriente y funciona en modo de polarización inversa.
+### Tensión Zener 
+### Transistores npn: 
 # Etapas de diseño de la solución
 # Diagrama del circuito electrónico implementado
 # Desarrollo e implementación del prototipo funcional
