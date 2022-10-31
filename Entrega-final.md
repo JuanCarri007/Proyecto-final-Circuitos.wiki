@@ -24,7 +24,11 @@ Para la elaboración de la solución, se tuvieron en cuenta los siguientes reque
 ### Diodo Zener 
 * Implementado en la solución como regulador de voltaje. Conocido como un diodo de ruptura. Dispositivo semiconductor altamente dopado (Ofrece poca resistencia al movimiento de la carga eléctrica), el cual permite que la corriente fluya tanto en dirección directa como inversa (En caso que el voltaje es mayor a la tensión de Zener o tensión de ruptura. Una vez se alcanza la tensión de ruptura empieza a conducir corriente y funciona en modo de polarización inversa [1].
 ### Tensión Zener 
+Aplicando la polarización inversa, cuando la tensión se acerca a la tensión Zener, el campo eléctrico de agotamiento se hace fuerte para sacar los electrones de su banda de valencia. Al aplicar un aumento en la ruptura de tensión se produce un rápido incremento en la corriente eléctrica. [2]
 ### Transistores npn: 
+* El transistor es un tipo de dispositivo electrónico semiconductor que opera sobre un flujo de corriente, modifica una señal de salida en respuesta a una entrada, entre sus usos más comunes se encuentra el amplificador, conmutador, oscilador o rectificador de señal. [3]
+* Es compuesto por 3 elementos: base, colector y emisor. La base es la que media entre el emisor (Por donde entra la corriente) y el colector (Por donde sale la corriente).
+* El transistor de unión bipolar (BJT) NPN está compuesto por tres regiones semi-conductoras, es decir, 3 pines de conexión. Tiene la función de ser un interruptor eléctrico o un amplificador. En este transistor, el flujo de corriente va desde el terminal emisor al terminal colector, formado con 2 capas de material tipo P (Posee átomos de impurezas que permiten la formación de hueco). Y tipo N ( posee átomos de impurezas que permiten la aparición de electrones). 
 # Etapas de diseño de la solución
 # Diagrama del circuito electrónico implementado
 # Desarrollo e implementación del prototipo funcional
@@ -33,6 +37,7 @@ Para la elaboración de la solución, se tuvieron en cuenta los siguientes reque
 # Validación por experimentación
 # Conclusiones
 # Referencias
-* [1] J. Bismarks. "Qué es un Diodo Zener? Aplicaciones y Funcionamiento". Electrónica Online. https://electronicaonline.net/componentes-electronicos/diodo/diodo-zener/.
-
+* [1] J. Bismarks. (2022, 9 abril). "Qué es un Diodo Zener? Aplicaciones y Funcionamiento". Electrónica Online. https://electronicaonline.net/componentes-electronicos/diodo/diodo-zener/.
+* [2] R. khan. (2015, 16 diciembre). "Zener Diode: Basic Operation and Applications". Digi-key Electronics. https://www.digikey.in/en/maker/blogs/zener-diode-basic-operation-and-applications
+* [3] (2017, 20 de noviembre). "El Transistor NPN – estructura y aplicaciones". Hetpro. https://hetpro-store.com/TUTORIALES/transistor-npn/.
 
