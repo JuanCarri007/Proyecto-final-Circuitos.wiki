@@ -1,6 +1,6 @@
 # Proyecto final - Circuitos y electrónica
 ### Integrantes: Juan David Cárdenas Rincón, Ángel David Gómez Sánchez, Alfonso Andrés Faraco Gómez
-## Introducción
+# Introducción
 ## Contextualización del problema
 La empresa Tanques Industriales S.A. quiere ofrecer a sus clientes tanques modernos con un sistema de indicadores del nivel de líquidos en el tanque y alarmas, dada la siguiente descripción: 
 * El tanque debe tener 4 niveles de llenado de líquidos.
