@@ -1,1 +1,45 @@
-Welcome to the Proyecto-final-Circuitos wiki!
+# Proyecto final - Circuitos y electrónica
+### Integrantes: Juan David Cárdenas Rincón, Ángel David Gómez Sánchez, Alfonso Andrés Faraco Gómez
+# Introducción
+## Contextualización del problema
+La empresa Tanques Industriales S.A. quiere ofrecer a sus clientes tanques modernos con un sistema de indicadores del nivel de líquidos en el tanque y alarmas, dada la siguiente descripción: 
+* El tanque debe tener 4 niveles de llenado de líquidos.
+> 1. Llenado muy bajo.
+> 2. Llenado correcto.
+> 3. Llenado alto.
+> 4. Llenado muy alto.
+* Para el diseño se requieren unos indicadores que muestren el nivel del agua en el tanque:
+> 1. Amarillo.
+> 2. Verde.
+> 3. Rojo.
+* Al llegar al nivel 4 (Llenado muy alto), se va a activar un sistema de alarma sonora que avise al operario un posible desbordamiento de agua en el tanque, la cual se va a desactivar por medio de un interruptor de parada.
+## Criterios de diseño
+Para la elaboración de la solución, se tuvieron en cuenta los siguientes requerimientos:
+> 1. El sistema debe indicar a un operario el nivel actual de llenado del tanque por medio de indicadores luminosos de diferentes colores; uno por cada nivel. La detección del nivel de agua dentro del tanque se puede realizar por medio de conductores eléctricos.
+> 2. El sistema debe generar una alarma sonora en el momento en que el tanque está próximo a desbordarse por medio de un actuador.
+> 3. El sistema debe permitir al operario desactivar la alarma por medio de un interruptor de parada.
+> 4. El sistema debe tener su propia fuente de alimentación portátil con regulador de voltaje (Zener).
+> 5. Para la solución, el sistema debe emplear transistores, diodos (Leds, Zener) y elementos resistivos, no se permite el uso de circuitos integrados ni tarjetas con microcontroladores, ni dip switch.
+## Explicación de conceptos:
+### Diodo Zener 
+* Implementado en la solución como regulador de voltaje. Conocido como un diodo de ruptura. Dispositivo semiconductor altamente dopado (Ofrece poca resistencia al movimiento de la carga eléctrica), el cual permite que la corriente fluya tanto en dirección directa como inversa (En caso que el voltaje es mayor a la tensión de Zener o tensión de ruptura. Una vez se alcanza la tensión de ruptura empieza a conducir corriente y funciona en modo de polarización inversa [1].
+### Tensión Zener 
+Aplicando la polarización inversa, cuando la tensión se acerca a la tensión Zener, el campo eléctrico de agotamiento se hace fuerte para sacar los electrones de su banda de valencia. Al aplicar un aumento en la ruptura de tensión se produce un rápido incremento en la corriente eléctrica. [2]
+### Transistores npn: 
+* El transistor es un tipo de dispositivo electrónico semiconductor que opera sobre un flujo de corriente, modifica una señal de salida en respuesta a una entrada, entre sus usos más comunes se encuentra el amplificador, conmutador, oscilador o rectificador de señal. [3]
+* Es compuesto por 3 elementos: base, colector y emisor. La base es la que media entre el emisor (Por donde entra la corriente) y el colector (Por donde sale la corriente).
+* El transistor de unión bipolar (BJT) NPN está compuesto por tres regiones semi-conductoras, es decir, 3 pines de conexión. Tiene la función de ser un interruptor eléctrico o un amplificador. En este transistor, el flujo de corriente va desde el terminal emisor al terminal colector, formado con 2 capas de material tipo P (Posee átomos de impurezas que permiten la formación de hueco). Y tipo N ( posee átomos de impurezas que permiten la aparición de electrones). [4]
+# Etapas de diseño de la solución
+# Diagrama del circuito electrónico implementado
+# Desarrollo e implementación del prototipo funcional
+# Desarrollo teórico del circuito propuesto
+# Validación por simulación
+# Validación por experimentación
+# Conclusiones
+# Referencias
+* [1] J. Bismarks. (2022, 9 abril). "Qué es un Diodo Zener? Aplicaciones y Funcionamiento". Electrónica Online. https://electronicaonline.net/componentes-electronicos/diodo/diodo-zener/.
+* [2] R. khan. (2015, 16 diciembre). "Zener Diode: Basic Operation and Applications". Digi-key Electronics. https://www.digikey.in/en/maker/blogs/zener-diode-basic-operation-and-applications
+* [3] (2017, 20 de noviembre). "El Transistor NPN – estructura y aplicaciones". Hetpro. https://hetpro-store.com/TUTORIALES/transistor-npn/.
+* [4] (2021, 5 de agosto). "Transistor". Concepto.de. https://concepto.de/transistor/.
+
+
