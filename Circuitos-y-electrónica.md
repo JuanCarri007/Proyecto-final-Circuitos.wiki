@@ -94,6 +94,66 @@ Durante el nivel de llenado de líquidos muy alto, los requerimientos solicitan 
 # Desarrollo e implementación del prototipo funcional
 # Desarrollo teórico del circuito propuesto
 # Validación por simulación
+
+<div align="center">
+
+## Simulación primer etapa (Tanque totalmente vacío)
+
+![image](https://user-images.githubusercontent.com/71296301/199392951-65a86f76-479f-44f1-b790-cf36885767af.png)
+
+</div>
+
+Para la validación por simulación del circuito funcional, la primer etapa considerada es cuando el tanque se encuentra totalmente vacío, en esta etapa, ningún led indicador del nivel del agua debe estar encendido.
+
+<div align="center">
+
+## Simulación segunda etapa (Llenado muy bajo)
+
+![image](https://user-images.githubusercontent.com/71296301/199394052-b5fea52c-d0fe-45a6-820b-9e58d54b6ff2.png)
+
+</div>
+
+Para la validación por simulación del circuito funcional, la segunda etapa considerada es cuando el tanque se encuentra en un nivel de llenado de agua muy bajo, en esta etapa, solo el led indicador del nivel 1 debe encenderse (Color azul). Cabe mencionar que, para la representación del nivel del agua, solo en la simulación, se utiliza interruptores que simulen el nivel del agua.
+
+<div align="center">
+
+## Simulación tercer etapa (Llenado correcto)
+
+![image](https://user-images.githubusercontent.com/71296301/199393674-6b874ef1-1ad3-4c50-b751-a4cd28b00d15.png)
+
+</div>
+
+Para la validación por simulación del circuito funcional, la tercera etapa considerada es cuando el tanque se encuentra en un nivel de llenado de agua correcto, en esta etapa, solo el led indicador del nivel 2 debe encenderse (Color amarillo). 
+
+<div align="center">
+
+## Simulación cuarta etapa (Llenado alto)
+
+![image](https://user-images.githubusercontent.com/71296301/199394422-2263b11f-8d04-49e4-bef3-07679e35baee.png)
+
+</div>
+
+Para la validación por simulación del circuito funcional, la cuarta etapa considerada es cuando el tanque se encuentra en un nivel de llenado de agua alto, en esta etapa, solo el led indicador del nivel 3 debe encenderse (Color rojo). 
+
+<div align="center">
+
+## Simulación quinta etapa (Llenado muy alto)
+
+![image](https://user-images.githubusercontent.com/71296301/199394861-aa4cae14-3f6a-4364-b025-56eeeb21f861.png)
+
+</div>
+
+Para la validación por simulación del circuito funcional, la quinta etapa considerada es cuando el tanque se encuentra en un nivel de desbordamiento de agua, en esta etapa, en el circuito experimental se debe activar una alarma una vez llegue a este nivel, por cuestiones de poder evidenciar los resultados en la simulación, se usó un led blanco en representación de la alarma sonora, cabe resaltar que esta solo puede desactivarse por el operario.
+
+<div align="center">
+
+## Evidencia de alarma desactivada por el operario
+
+![image](https://user-images.githubusercontent.com/71296301/199395805-905e8a2a-4e3b-4056-9c88-0b25129e5c18.png)
+
+</div>
+
+La siguiente imagen representa lo que ocurre cuando el operario desactiva la alarma sonora, en el caso de la simulación, el led blanco deja de estar encendido una vez entra una señal al transistor negador encargado de controlar las señales que recibe la alarma. Como se puede evidenciar, todos los interruptores están permitiendo el flujo de la corriente.
 # Validación por experimentación
 # Retos
 # Conclusiones
