@@ -20,6 +20,7 @@ Para la elaboración de la solución, se tuvieron en cuenta los siguientes reque
 > 3. El sistema debe permitir al operario desactivar la alarma por medio de un interruptor de parada.
 > 4. El sistema debe tener su propia fuente de alimentación portátil con regulador de voltaje (Zener).
 > 5. Para la solución, el sistema debe emplear transistores, diodos (Leds, Zener) y elementos resistivos, no se permite el uso de circuitos integrados ni tarjetas con microcontroladores, ni dip switch.
+## Referencias a usar en el diseño de la solución
 ## Explicación de conceptos:
 ### Diodo Zener 
 * Implementado en la solución como regulador de voltaje. Conocido como un diodo de ruptura. Dispositivo semiconductor altamente dopado (Ofrece poca resistencia al movimiento de la carga eléctrica), el cual permite que la corriente fluya tanto en dirección directa como inversa (En caso que el voltaje es mayor a la tensión de Zener o tensión de ruptura. Una vez se alcanza la tensión de ruptura empieza a conducir corriente y funciona en modo de polarización inversa [2].
