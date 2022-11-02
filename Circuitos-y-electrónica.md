@@ -76,6 +76,21 @@ Para esta parte del circuito, lo que se implementó fue el uso de un transistor 
 Como se muestra en la figura, del interruptor que se encuentra previo a la resistencia R3 sale una señal dirigida a un transistor negador, el cual permite controlar que solo se encienda el led del nivel en el que se encuentra la corriente si el nivel del agua no ha llegado al siguiente nivel, lo que permite que solo se encienda el led indicador de cada nivel de agua. 
 
 _**La implementación realizada previamente se llevó a cabo para los 3 indicadores del nivel del agua.**_
+
+<div align="center">
+
+## Diagrama representación de alarma sonora
+
+</div>
+
+Durante el nivel de llenado de líquidos muy alto, los requerimientos solicitan la implementación de una alarma sonora una vez esta llegue al nivel de desbordamiento del tanque, la siguiente imagen es una representación del circuito implementado para la alarma sonora.
+
+<div align="center">
+
+![Alarma sonora](https://user-images.githubusercontent.com/71296301/199385076-f18ffe0c-ec74-4eaf-93b9-3cd317476d52.SVG)
+
+</div>
+
 # Desarrollo e implementación del prototipo funcional
 # Desarrollo teórico del circuito propuesto
 # Validación por simulación
