@@ -31,6 +31,9 @@ Aplicando la polarización inversa, cuando la tensión se acerca a la tensión Z
 * El transistor de unión bipolar (BJT) NPN está compuesto por tres regiones semi-conductoras, es decir, 3 pines de conexión. Tiene la función de ser un interruptor eléctrico o un amplificador. En este transistor, el flujo de corriente va desde el terminal emisor al terminal colector, formado con 2 capas de material tipo P (Posee átomos de impurezas que permiten la formación de hueco). Y tipo N ( posee átomos de impurezas que permiten la aparición de electrones). [4]
 # Etapas de diseño de la solución
 # Diagrama del circuito electrónico implementado
+
+![Todo](https://user-images.githubusercontent.com/71296301/199371461-f8fb9922-cfa4-4d31-972f-32807d102f88.SVG)
+
 # Desarrollo e implementación del prototipo funcional
 # Desarrollo teórico del circuito propuesto
 # Validación por simulación
