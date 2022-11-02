@@ -47,6 +47,35 @@ Durante la elaboración del prototipo simulado en la suite Proteus, durante el d
 </div>
 
 La aplicación dada en el proyecto para el diodo Zener fue la de regulador de voltaje, su conexión se realizó de forma paralela a la carga para que tenga un sesgo inverso y, una vez supere la tensión de ruptura, la tensión a través de la carga se vuelve constante. La fuente de alimentación que entra tiene 10 voltios, mediante pasa por el diodo Zener el voltaje de salida pasa a ser de 5 voltios.
+
+<div align="center">
+
+## Diagrama representación del nivel del agua
+
+![Corriente](https://user-images.githubusercontent.com/71296301/199380250-2382829e-a55a-4e04-b8ac-769603f3e527.SVG)
+</div>
+
+Como se mencionó anteriormente, para representar el flujo del nivel del agua en la suite Proteus, se procedió a implementar interruptores que representen si el nivel del agua llegó a ese nivel, para esto se implementó el uso de un transistor NPN que envíe una señal a un transistor negador, que se explicará a continuación.
+
+<div align="center">
+
+## Diagrama representación de indicador del nivel del agua
+
+![Indicador](https://user-images.githubusercontent.com/71296301/199381337-3d6c95f8-aeb6-4b79-9c26-67367187c42a.SVG)
+
+</div>
+
+Para esta parte del circuito, lo que se implementó fue el uso de un transistor negador, esto con el fin de que, además de recibir una señal positiva de parte del indicador de paso de corriente del agua, recibirá una señal proveniente del siguiente indicador de nivel del agua, la cual se explica con la siguiente imagen:
+
+<div align="center">
+
+![Indicador2](https://user-images.githubusercontent.com/71296301/199382455-1021ed88-c190-4f82-ad81-90c471a0dca1.SVG)
+
+</div>
+
+Como se muestra en la figura, del interruptor que se encuentra previo a la resistencia R3 sale una señal dirigida a un transistor negador, el cual permite controlar que solo se encienda el led del nivel en el que se encuentra la corriente si el nivel del agua no ha llegado al siguiente nivel, lo que permite que solo se encienda el led indicador de cada nivel de agua. 
+
+_**La implementación realizada previamente se llevó a cabo para los 3 indicadores del nivel del agua.**_
 # Desarrollo e implementación del prototipo funcional
 # Desarrollo teórico del circuito propuesto
 # Validación por simulación
