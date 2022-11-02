@@ -14,12 +14,12 @@ La empresa Tanques Industriales S.A. quiere ofrecer a sus clientes tanques moder
 > 3. Rojo.
 * Al llegar al nivel 4 (Llenado muy alto), se va a activar un sistema de alarma sonora que avise al operario un posible desbordamiento de agua en el tanque, la cual se va a desactivar por medio de un interruptor de parada [1].
 ## Criterios de diseño
-Para la elaboración de la solución, se tuvieron en cuenta los siguientes requerimientos:
+Para la elaboración de la solución, se tuvieron en cuenta los siguientes requerimientos [1]:
 > 1. El sistema debe indicar a un operario el nivel actual de llenado del tanque por medio de indicadores luminosos de diferentes colores; uno por cada nivel. La detección del nivel de agua dentro del tanque se puede realizar por medio de conductores eléctricos.
 > 2. El sistema debe generar una alarma sonora en el momento en que el tanque está próximo a desbordarse por medio de un actuador.
 > 3. El sistema debe permitir al operario desactivar la alarma por medio de un interruptor de parada.
 > 4. El sistema debe tener su propia fuente de alimentación portátil con regulador de voltaje (Zener).
-> 5. Para la solución, el sistema debe emplear transistores, diodos (Leds, Zener) y elementos resistivos, no se permite el uso de circuitos integrados ni tarjetas con microcontroladores, ni dip switch [1].
+> 5. Para la solución, el sistema debe emplear transistores, diodos (Leds, Zener) y elementos resistivos, no se permite el uso de circuitos integrados ni tarjetas con microcontroladores, ni dip switch.
 ## Explicación de conceptos:
 ### Diodo Zener 
 * Implementado en la solución como regulador de voltaje. Conocido como un diodo de ruptura. Dispositivo semiconductor altamente dopado (Ofrece poca resistencia al movimiento de la carga eléctrica), el cual permite que la corriente fluya tanto en dirección directa como inversa (En caso que el voltaje es mayor a la tensión de Zener o tensión de ruptura. Una vez se alcanza la tensión de ruptura empieza a conducir corriente y funciona en modo de polarización inversa [2].
