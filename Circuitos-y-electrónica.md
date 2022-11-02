@@ -31,7 +31,9 @@ Aplicando la polarización inversa, cuando la tensión se acerca a la tensión Z
 * El transistor de unión bipolar (BJT) NPN está compuesto por tres regiones semi-conductoras, es decir, 3 pines de conexión. Tiene la función de ser un interruptor eléctrico o un amplificador. En este transistor, el flujo de corriente va desde el terminal emisor al terminal colector, formado con 2 capas de material tipo P (Posee átomos de impurezas que permiten la formación de hueco). Y tipo N ( posee átomos de impurezas que permiten la aparición de electrones). [4]
 # Etapas de diseño de la solución
 # Diagrama del circuito electrónico implementado
+Durante la elaboración del prototipo simulado en la suite Proteus, durante el desarrollo del proyecto, para simular el paso de la corriente del agua en el tanque, lo que se llevó a cabo fue la implementación de interruptores que permitan simular en qué nivel del agua se encuentra el tanque, cabe resaltar que esto es algo que se realizó únicamente en la simulación y para facilitar la ejemplificación del paso de corriente.
 <div align="center">
+## Diagrama circuito completo
 
 ![Todo](https://user-images.githubusercontent.com/71296301/199371461-f8fb9922-cfa4-4d31-972f-32807d102f88.SVG)
 </div>
