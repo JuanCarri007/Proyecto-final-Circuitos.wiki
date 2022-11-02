@@ -39,6 +39,14 @@ Durante la elaboración del prototipo simulado en la suite Proteus, durante el d
 ![Todo](https://user-images.githubusercontent.com/71296301/199371461-f8fb9922-cfa4-4d31-972f-32807d102f88.SVG)
 </div>
 
+<div align="center">
+
+## Diagrama representación del Zener
+
+![Zener](https://user-images.githubusercontent.com/71296301/199375123-b824f784-8ae2-4372-8ccc-a8a168f3f139.SVG)
+</div>
+
+La aplicación dada en el proyecto para el diodo Zener fue la de regulador de voltaje, su conexión se realizó de forma paralela a la carga para que tenga un sesgo inverso y, una vez supere la tensión de ruptura, la tensión a través de la carga se vuelve constante. La fuente de alimentación que entra tiene 10 voltios, mediante pasa por el diodo Zener el voltaje de salida pasa a ser de 5 voltios.
 # Desarrollo e implementación del prototipo funcional
 # Desarrollo teórico del circuito propuesto
 # Validación por simulación
