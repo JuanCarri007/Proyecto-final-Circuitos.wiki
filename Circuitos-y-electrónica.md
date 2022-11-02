@@ -43,6 +43,16 @@ Aplicando la polarización inversa, cuando la tensión se acerca a la tensión Z
 * El transistor es un tipo de dispositivo electrónico semiconductor que opera sobre un flujo de corriente, modifica una señal de salida en respuesta a una entrada, entre sus usos más comunes se encuentra el amplificador, conmutador, oscilador o rectificador de señal. [4]
 * Es compuesto por 3 elementos: base, colector y emisor. La base es la que media entre el emisor (Por donde entra la corriente) y el colector (Por donde sale la corriente).
 * El transistor de unión bipolar (BJT) NPN está compuesto por tres regiones semi-conductoras, es decir, 3 pines de conexión. Tiene la función de ser un interruptor eléctrico o un amplificador. En este transistor, el flujo de corriente va desde el terminal emisor al terminal colector, formado con 2 capas de material tipo P (Posee átomos de impurezas que permiten la formación de hueco). Y tipo N ( posee átomos de impurezas que permiten la aparición de electrones). [5]
+### Transistor negador:
+* Como se ha evidenciado en el uso de compuertas lógicas, las compuertas not se encargan de invertir una señal de salida, comportamiento que se explica a continuación:
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/71296301/199623133-82f583e3-620a-4f0f-ab5c-63d52ceee5fb.png)
+
+</div>
+
+* Dado el diseño ingenieril realizado para el circuito, se llevó a cabo la implementación de un transistor negador. Así como las compuertas lógicas, la salida del transistor es la negación de la señal que entra al dispositivo.
+* Durante la etapa de diseño de la solución, el transistor negador se implementó como un método de verificación que asegura que, la luz indicadora de cada nivel de agua solo se va a encender si se encuentra en dicho nivel, es decir, no habrá otra luz encendida a excepción del led indicador del nivel del agua en ese periodo de tiempo.
 # Etapas de diseño de la solución
 # Diagrama del circuito electrónico implementado
 Durante la elaboración del prototipo simulado en la suite Proteus, durante el desarrollo del proyecto, para simular el paso de la corriente del agua en el tanque, lo que se llevó a cabo fue la implementación de interruptores que permitan simular en qué nivel del agua se encuentra el tanque, cabe resaltar que esto es algo que se realizó únicamente en la simulación y para facilitar la ejemplificación del paso del agua.
