@@ -95,6 +95,7 @@ Durante el nivel de llenado de líquidos muy alto, los requerimientos solicitan 
 # Desarrollo teórico del circuito propuesto
 # Validación por simulación
 # Validación por experimentación
+# Retos
 # Conclusiones
 # Referencias
 * [1] J. Bismarks. (2022, 9 abril). "Qué es un Diodo Zener? Aplicaciones y Funcionamiento". Electrónica Online. https://electronicaonline.net/componentes-electronicos/diodo/diodo-zener/.
