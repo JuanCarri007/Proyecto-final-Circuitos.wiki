@@ -1,1 +1,204 @@
+# Proyecto final - Circuitos y electrónica
+### Integrantes: Juan David Cárdenas Rincón, Ángel David Gómez Sánchez, Alfonso Andrés Faraco Gómez
+# Introducción
+## Contextualización del problema
+La empresa Tanques Industriales S.A. quiere ofrecer a sus clientes tanques modernos con un sistema de indicadores del nivel de líquidos en el tanque y alarmas, dada la siguiente descripción: 
+* El tanque debe tener 4 niveles de llenado de líquidos.
+> 1. Llenado muy bajo.
+> 2. Llenado correcto.
+> 3. Llenado alto.
+> 4. Llenado muy alto.
+* Para el diseño se requieren unos indicadores que muestren el nivel del agua en el tanque:
+> 1. Amarillo.
+> 2. Verde.
+> 3. Rojo.
+* Al llegar al nivel 4 (Llenado muy alto), se va a activar un sistema de alarma sonora que avise al operario un posible desbordamiento de agua en el tanque, la cual se va a desactivar por medio de un interruptor de parada [1].
+## Criterios de diseño
+Para la elaboración de la solución, se tuvieron en cuenta los siguientes requerimientos [1]:
+> 1. El sistema debe indicar a un operario el nivel actual de llenado del tanque por medio de indicadores luminosos de diferentes colores; uno por cada nivel. La detección del nivel de agua dentro del tanque se puede realizar por medio de conductores eléctricos.
+> 2. El sistema debe generar una alarma sonora en el momento en que el tanque está próximo a desbordarse por medio de un actuador.
+> 3. El sistema debe permitir al operario desactivar la alarma por medio de un interruptor de parada.
+> 4. El sistema debe tener su propia fuente de alimentación portátil con regulador de voltaje (Zener).
+> 5. Para la solución, el sistema debe emplear transistores, diodos (Leds, Zener) y elementos resistivos, no se permite el uso de circuitos integrados ni tarjetas con microcontroladores, ni dip switch.
+## Referencias a usar en el diseño de la solución
+Las referencias implementadas fueron las siguientes:
+* 2sc945 Transitor Npn.
+* Buzzer Activo 3V a 12v - Zumbador.
+* Leds RGB.
+* Diodo Zener de 1 watt.
+* Resistencias con valores de: 
+> * 200 ohmnios.
+> * 220 ohmnios.
+> * 400 ohmnios.
+> * 800 ohmnios.
+> * 1.6k ohmnios.
+> * 39k ohmnios.
+
+## Explicación de conceptos:
+### Diodo Zener 
+* Implementado en la solución como regulador de voltaje. Conocido como un diodo de ruptura. Dispositivo semiconductor altamente dopado (Ofrece poca resistencia al movimiento de la carga eléctrica), el cual permite que la corriente fluya tanto en dirección directa como inversa (En caso que el voltaje es mayor a la tensión de Zener o tensión de ruptura. Una vez se alcanza la tensión de ruptura empieza a conducir corriente y funciona en modo de polarización inversa [2].
+### Tensión Zener 
+Aplicando la polarización inversa, cuando la tensión se acerca a la tensión Zener, el campo eléctrico de agotamiento se hace fuerte para sacar los electrones de su banda de valencia. Al aplicar un aumento en la ruptura de tensión se produce un rápido incremento en la corriente eléctrica. [3]
+### Transistores npn: 
+* El transistor es un tipo de dispositivo electrónico semiconductor que opera sobre un flujo de corriente, modifica una señal de salida en respuesta a una entrada, entre sus usos más comunes se encuentra el amplificador, conmutador, oscilador o rectificador de señal. [4]
+* Es compuesto por 3 elementos: base, colector y emisor. La base es la que media entre el emisor (Por donde entra la corriente) y el colector (Por donde sale la corriente).
+* El transistor de unión bipolar (BJT) NPN está compuesto por tres regiones semi-conductoras, es decir, 3 pines de conexión. Tiene la función de ser un interruptor eléctrico o un amplificador. En este transistor, el flujo de corriente va desde el terminal emisor al terminal colector, formado con 2 capas de material tipo P (Posee átomos de impurezas que permiten la formación de hueco). Y tipo N ( posee átomos de impurezas que permiten la aparición de electrones). [5]
+* La función del transistor es la de automatizar el paso de corriente y alimentación de los leds, ya que, mientras no se le proporciona un voltaje a la terminal de la base, su función es bloquear el flujo de corriente. Si se le proporciona un voltaje permite el flujo de corriente, por lo que las luces se encienden [6].
+* Para la implementación del diseño, al aplicar agua, mientras esta llegue a cada nivel en específico, funciona como un sensor que da una señal de voltaje y permite que fluya la corriente por el transistor.
+* Al terminal de la base hay que aplicarle por lo menos 0.7 voltios para que el transistor permita el flujo de corriente.
+* A diferencia del transistor tipo PNP, La corriente que va entrando al transistor se acumula, es decir, si del colector de entran 20 miliamperios y de la base le entran 5 miliamperios, la corriente en el emisor va a ser de 25 miliamperios [6].
+* Para entender el funcionamiento de un transistor NPN, se puede hacer una analogía con el paso de corriente de agua en una tubería, donde el flujo del agua es controlado por una compuerta giratoria, y entre más se abra la compuerta, más agua va a fluir. Además, se necesita una cierta cantidad de agua para forzar la apertura de la compuerta, cuanta más agua fluya en la tubería, más se abre la compuerta y permita que más agua fluya en la tubería principal.
+### Transistor negador:
+* Como se ha evidenciado en el uso de compuertas lógicas, las compuertas not se encargan de invertir una señal de salida, comportamiento que se explica a continuación:
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/71296301/199623133-82f583e3-620a-4f0f-ab5c-63d52ceee5fb.png)
+
+</div>
+
+* Dado el diseño ingenieril realizado para el circuito, se llevó a cabo la implementación de un transistor negador. Así como las compuertas lógicas, la salida del transistor es la negación de la señal que entra al dispositivo.
+* Durante la etapa de diseño de la solución, el transistor negador se implementó como un método de verificación que asegura que, la luz indicadora de cada nivel de agua solo se va a encender si se encuentra en dicho nivel, es decir, no habrá otra luz encendida a excepción del led indicador del nivel del agua en ese periodo de tiempo.
+
+<div align="center">
+
+![Transistor not](https://user-images.githubusercontent.com/71296301/199625150-49ecd8a2-caeb-4b9a-873e-9d8c1a0ce3b1.SVG)
+
+</div>
+
+# Etapas de diseño de la solución
+# Diagrama del circuito electrónico implementado
+Durante la elaboración del prototipo simulado en la suite Proteus, durante el desarrollo del proyecto, para simular el paso de la corriente del agua en el tanque, lo que se llevó a cabo fue la implementación de interruptores que permitan simular en qué nivel del agua se encuentra el tanque, cabe resaltar que esto es algo que se realizó únicamente en la simulación y para facilitar la ejemplificación del paso del agua.
+<div align="center">
+
+## Diagrama circuito completo
+
+![Todo](https://user-images.githubusercontent.com/71296301/199371461-f8fb9922-cfa4-4d31-972f-32807d102f88.SVG)
+</div>
+
+<div align="center">
+
+## Diagrama representación del Zener
+
+![Zener](https://user-images.githubusercontent.com/71296301/199375123-b824f784-8ae2-4372-8ccc-a8a168f3f139.SVG)
+</div>
+
+La aplicación dada en el proyecto para el diodo Zener fue la de regulador de voltaje, su conexión se realizó de forma paralela a la carga para que tenga un sesgo inverso y, una vez supere la tensión de ruptura, la tensión a través de la carga se vuelve constante. La fuente de alimentación que entra tiene 10 voltios, mediante pasa por el diodo Zener el voltaje de salida pasa a ser de 5 voltios.
+
+<div align="center">
+
+## Diagrama representación del nivel del agua
+
+![Corriente](https://user-images.githubusercontent.com/71296301/199380250-2382829e-a55a-4e04-b8ac-769603f3e527.SVG)
+</div>
+
+Como se mencionó anteriormente, para representar el flujo del nivel del agua en la suite Proteus, se procedió a implementar interruptores que representen si el nivel del agua llegó a ese nivel, para esto se implementó el uso de un transistor NPN que envíe una señal a un transistor negador, que se explicará a continuación.
+
+<div align="center">
+
+## Diagrama representación de indicador del nivel del agua
+
+![Indicador](https://user-images.githubusercontent.com/71296301/199381337-3d6c95f8-aeb6-4b79-9c26-67367187c42a.SVG)
+
+</div>
+
+Para esta parte del circuito, lo que se implementó fue el uso de un transistor negador, esto con el fin de que, además de recibir una señal positiva de parte del indicador de paso de corriente del agua, recibirá una señal proveniente del siguiente indicador de nivel del agua, la cual se explica con la siguiente imagen:
+
+<div align="center">
+
+![Indicador2](https://user-images.githubusercontent.com/71296301/199382455-1021ed88-c190-4f82-ad81-90c471a0dca1.SVG)
+
+</div>
+
+Como se muestra en la figura, del interruptor que se encuentra previo a la resistencia R3 sale una señal dirigida a un transistor negador, el cual permite controlar que solo se encienda el led del nivel en el que se encuentra la corriente si el nivel del agua no ha llegado al siguiente nivel, lo que permite que solo se encienda el led indicador de cada nivel de agua. 
+
+_**La implementación realizada previamente se llevó a cabo para los 3 indicadores del nivel del agua.**_
+
+<div align="center">
+
+## Diagrama representación de alarma sonora
+
+</div>
+
+Durante el nivel de llenado de líquidos muy alto, los requerimientos solicitan la implementación de una alarma sonora una vez esta llegue al nivel de desbordamiento del tanque, la siguiente imagen es una representación del circuito implementado para la alarma sonora.
+
+<div align="center">
+
+![Alarma sonora](https://user-images.githubusercontent.com/71296301/199385076-f18ffe0c-ec74-4eaf-93b9-3cd317476d52.SVG)
+
+</div>
+
+# Desarrollo e implementación del prototipo funcional
+# Desarrollo teórico del circuito propuesto
+# Validación por simulación
+
+<div align="center">
+
+## Simulación primer etapa (Tanque totalmente vacío)
+
+![image](https://user-images.githubusercontent.com/71296301/199392951-65a86f76-479f-44f1-b790-cf36885767af.png)
+
+</div>
+
+Para la validación por simulación del circuito funcional, la primer etapa considerada es cuando el tanque se encuentra totalmente vacío, en esta etapa, ningún led indicador del nivel del agua debe estar encendido.
+
+<div align="center">
+
+## Simulación segunda etapa (Llenado muy bajo)
+
+![image](https://user-images.githubusercontent.com/71296301/199394052-b5fea52c-d0fe-45a6-820b-9e58d54b6ff2.png)
+
+</div>
+
+Para la validación por simulación del circuito funcional, la segunda etapa considerada es cuando el tanque se encuentra en un nivel de llenado de agua muy bajo, en esta etapa, solo el led indicador del nivel 1 debe encenderse (Color azul). Cabe mencionar que, para la representación del nivel del agua, solo en la simulación, se utiliza interruptores que simulen el nivel del agua.
+
+<div align="center">
+
+## Simulación tercer etapa (Llenado correcto)
+
+![image](https://user-images.githubusercontent.com/71296301/199393674-6b874ef1-1ad3-4c50-b751-a4cd28b00d15.png)
+
+</div>
+
+Para la validación por simulación del circuito funcional, la tercera etapa considerada es cuando el tanque se encuentra en un nivel de llenado de agua correcto, en esta etapa, solo el led indicador del nivel 2 debe encenderse (Color amarillo). 
+
+<div align="center">
+
+## Simulación cuarta etapa (Llenado alto)
+
+![image](https://user-images.githubusercontent.com/71296301/199394422-2263b11f-8d04-49e4-bef3-07679e35baee.png)
+
+</div>
+
+Para la validación por simulación del circuito funcional, la cuarta etapa considerada es cuando el tanque se encuentra en un nivel de llenado de agua alto, en esta etapa, solo el led indicador del nivel 3 debe encenderse (Color rojo). 
+
+<div align="center">
+
+## Simulación quinta etapa (Llenado muy alto)
+
+![image](https://user-images.githubusercontent.com/71296301/199394861-aa4cae14-3f6a-4364-b025-56eeeb21f861.png)
+
+</div>
+
+Para la validación por simulación del circuito funcional, la quinta etapa considerada es cuando el tanque se encuentra en un nivel de desbordamiento de agua, en esta etapa, en el circuito experimental se debe activar una alarma una vez llegue a este nivel, por cuestiones de poder evidenciar los resultados en la simulación, se usó un led blanco en representación de la alarma sonora, cabe resaltar que esta solo puede desactivarse por el operario.
+
+<div align="center">
+
+## Evidencia de alarma desactivada por el operario
+
+![image](https://user-images.githubusercontent.com/71296301/199395805-905e8a2a-4e3b-4056-9c88-0b25129e5c18.png)
+
+</div>
+
+La siguiente imagen representa lo que ocurre cuando el operario desactiva la alarma sonora, en el caso de la simulación, el led blanco deja de estar encendido una vez entra una señal al transistor negador encargado de controlar las señales que recibe la alarma. Como se puede evidenciar, todos los interruptores están permitiendo el flujo de la corriente.
+# Validación por experimentación
+# Retos
+# Conclusiones
+# Referencias
+* [1] J.M.A López King, "Proyecto final - Circuitos y electrónica".
+* [2] J. Bismarks. (2022, 9 abril). "Qué es un Diodo Zener? Aplicaciones y Funcionamiento". Electrónica Online. https://electronicaonline.net/componentes-electronicos/diodo/diodo-zener/.
+* [3] R. khan. (2015, 16 diciembre). "Zener Diode: Basic Operation and Applications". Digi-key Electronics. https://www.digikey.in/en/maker/blogs/zener-diode-basic-operation-and-applications
+* [4] (2017, 20 de noviembre). "El Transistor NPN – estructura y aplicaciones". Hetpro. https://hetpro-store.com/TUTORIALES/transistor-npn/.
+* [5] (2021, 5 de agosto). "Transistor". Concepto.de. https://concepto.de/transistor/.
+* [6] Mentalidad De Ingeniería. (27 de marzo de 2021). Transistor Explicado - Cómo Funcionan los Transistores. [Video en línea]. Disponible: https://www.youtube.com/watch?v=zh7PeHAZRLY
+
 
