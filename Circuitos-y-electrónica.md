@@ -199,5 +199,6 @@ La siguiente imagen representa lo que ocurre cuando el operario desactiva la ala
 * [3] R. khan. (2015, 16 diciembre). "Zener Diode: Basic Operation and Applications". Digi-key Electronics. https://www.digikey.in/en/maker/blogs/zener-diode-basic-operation-and-applications
 * [4] (2017, 20 de noviembre). "El Transistor NPN – estructura y aplicaciones". Hetpro. https://hetpro-store.com/TUTORIALES/transistor-npn/.
 * [5] (2021, 5 de agosto). "Transistor". Concepto.de. https://concepto.de/transistor/.
+* [6] Mentalidad De Ingeniería. (27 de marzo de 2021). Transistor Explicado - Cómo Funcionan los Transistores. [Video en línea]. Disponible: https://www.youtube.com/watch?v=zh7PeHAZRLY
 
 
