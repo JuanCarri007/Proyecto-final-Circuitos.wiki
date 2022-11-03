@@ -53,6 +53,13 @@ Aplicando la polarización inversa, cuando la tensión se acerca a la tensión Z
 
 * Dado el diseño ingenieril realizado para el circuito, se llevó a cabo la implementación de un transistor negador. Así como las compuertas lógicas, la salida del transistor es la negación de la señal que entra al dispositivo.
 * Durante la etapa de diseño de la solución, el transistor negador se implementó como un método de verificación que asegura que, la luz indicadora de cada nivel de agua solo se va a encender si se encuentra en dicho nivel, es decir, no habrá otra luz encendida a excepción del led indicador del nivel del agua en ese periodo de tiempo.
+
+<div align="center">
+
+![Transistor not](https://user-images.githubusercontent.com/71296301/199625150-49ecd8a2-caeb-4b9a-873e-9d8c1a0ce3b1.SVG)
+
+</div>
+
 # Etapas de diseño de la solución
 # Diagrama del circuito electrónico implementado
 Durante la elaboración del prototipo simulado en la suite Proteus, durante el desarrollo del proyecto, para simular el paso de la corriente del agua en el tanque, lo que se llevó a cabo fue la implementación de interruptores que permitan simular en qué nivel del agua se encuentra el tanque, cabe resaltar que esto es algo que se realizó únicamente en la simulación y para facilitar la ejemplificación del paso del agua.
