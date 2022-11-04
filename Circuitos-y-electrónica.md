@@ -65,6 +65,10 @@ Aplicando la polarización inversa, cuando la tensión se acerca a la tensión Z
 
 </div>
 
+### Electrolitos
+Cualquier sustancia que contiene en su composición iones libres, capaz de conducir la electricidad. Esto quiere decir que, para que una disolución sea conductora de electricidad es necesario la presencia de iones. Aquellas sustancias que en disolución se disocian formando iones conducen electricidad y se denominan electrolitos [7].
+
+Los iones formados por las disoluciones poseen una capacidad para moverse y transportar electricidad. La conductividad eléctrica de un electrolito es la capacidad que tiene este para transmitir corriente eléctrica. Cabe mencionar que, para el diseño ingenieril de la solución, y generar conductividad en el agua usada en el proyecto, se mezcló agua con sal.
 # Etapas de diseño de la solución
 El diseño ingenieril planteado se implementó en base a que el funcionamiento de los indicadores del nivel del agua (LEDs) se enciendan mientras se encuentren en el nivel de agua específico, es decir, solo permanecerá encendido el indicador del nivel correspondiente.
 Para la etapa de diseño, se llevó a cabo 3 procesos:
@@ -208,5 +212,5 @@ La siguiente imagen representa lo que ocurre cuando el operario desactiva la ala
 * [4] (2017, 20 de noviembre). "El Transistor NPN – estructura y aplicaciones". Hetpro. https://hetpro-store.com/TUTORIALES/transistor-npn/.
 * [5] (2021, 5 de agosto). "Transistor". Concepto.de. https://concepto.de/transistor/.
 * [6] Mentalidad De Ingeniería. (27 de marzo de 2021). Transistor Explicado - Cómo Funcionan los Transistores. [Video en línea]. Disponible: https://www.youtube.com/watch?v=zh7PeHAZRLY
-
+* [7] "Laboratorio en Química 4.0 [PRÁCTICAS QUÍMICA 6]". Página de inicio | Universidad de Granada. https://www.ugr.es/~laboratoriodequimica/practicas_II/6_6_practica.htm.
 
