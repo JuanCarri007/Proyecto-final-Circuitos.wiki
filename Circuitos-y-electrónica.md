@@ -198,6 +198,8 @@ Para la validación por simulación del circuito funcional, la quinta etapa cons
 La siguiente imagen representa lo que ocurre cuando el operario desactiva la alarma sonora, en el caso de la simulación, el led blanco deja de estar encendido una vez entra una señal al transistor negador encargado de controlar las señales que recibe la alarma. Como se puede evidenciar, todos los interruptores están permitiendo el flujo de la corriente.
 # Validación por experimentación
 # Retos
+* Uno de los retos presentados a lo largo del planteamiento de la solución fue el proceso de reconocimiento del nivel de agua en el vaso; para esto, se llevó a cabo la implementación de agua con electrolitos para permitir conductividad, para facilitar el reconocimiento del nivel del agua en el circuito.
+
 # Conclusiones
 # Referencias
 * [1] J.M.A López King, "Proyecto final - Circuitos y electrónica".
