@@ -66,6 +66,12 @@ Aplicando la polarización inversa, cuando la tensión se acerca a la tensión Z
 </div>
 
 # Etapas de diseño de la solución
+El diseño ingenieril planteado se implementó en base a que el funcionamiento de los indicadores del nivel del agua (LEDs) se enciendan mientras se encuentren en el nivel de agua específico, es decir, solo permanecerá encendido el indicador del nivel correspondiente.
+Para la etapa de diseño, se llevó a cabo 3 procesos:
+1. Implementación del diodo Zener: Su aplicación durante el proceso fue la de regulador de voltaje, el cual limita la corriente a través del diodo y elimina el exceso de voltaje cuando el diodo está conduciendo voltaje.
+2. Planificación del led dado que llegue a un nivel en específico.
+a. Dado que queremos que las luces de los leds de los niveles previos se apaguen cuando esté en el nivel actual, se realizó la implementación del transistor negador. Si el próximo no está encendido, el actual se va a encender, y si el próximo está encendido, el transistor redirige la corriente a tierra.
+3. Planificación del diseño de la alarma, en este punto el transistor negador se compara con una señal que la apaga.
 # Diagrama del circuito electrónico implementado
 Durante la elaboración del prototipo simulado en la suite Proteus, durante el desarrollo del proyecto, para simular el paso de la corriente del agua en el tanque, lo que se llevó a cabo fue la implementación de interruptores que permitan simular en qué nivel del agua se encuentra el tanque, cabe resaltar que esto es algo que se realizó únicamente en la simulación y para facilitar la ejemplificación del paso del agua.
 <div align="center">
