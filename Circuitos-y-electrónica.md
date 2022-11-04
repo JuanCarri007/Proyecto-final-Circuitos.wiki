@@ -201,6 +201,8 @@ Para la validación por simulación del circuito funcional, la quinta etapa cons
 
 La siguiente imagen representa lo que ocurre cuando el operario desactiva la alarma sonora, en el caso de la simulación, el led blanco deja de estar encendido una vez entra una señal al transistor negador encargado de controlar las señales que recibe la alarma. Como se puede evidenciar, todos los interruptores están permitiendo el flujo de la corriente.
 # Validación por experimentación
+## Video de la validación por experimentación
+https://youtu.be/JdQAlXfhydE
 # Retos
 * Uno de los retos presentados a lo largo del planteamiento de la solución fue el proceso de reconocimiento del nivel de agua en el vaso; para esto, se llevó a cabo la implementación de agua con electrolitos para permitir conductividad, para facilitar el reconocimiento del nivel del agua en el circuito.
 * Caída de la fuente a lo largo del circuito: Debido a que hay muchos elementos que quedan cerrados en el sistema, se presentaba una caída de corriente que hacía que el buzzer no sonara.
@@ -213,4 +215,3 @@ La siguiente imagen representa lo que ocurre cuando el operario desactiva la ala
 * [5] (2021, 5 de agosto). "Transistor". Concepto.de. https://concepto.de/transistor/.
 * [6] Mentalidad De Ingeniería. (27 de marzo de 2021). Transistor Explicado - Cómo Funcionan los Transistores. [Video en línea]. Disponible: https://www.youtube.com/watch?v=zh7PeHAZRLY
 * [7] "Laboratorio en Química 4.0 [PRÁCTICAS QUÍMICA 6]". Página de inicio | Universidad de Granada. https://www.ugr.es/~laboratoriodequimica/practicas_II/6_6_practica.htm.
-
