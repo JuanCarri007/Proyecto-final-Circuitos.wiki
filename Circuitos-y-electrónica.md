@@ -203,7 +203,7 @@ La siguiente imagen representa lo que ocurre cuando el operario desactiva la ala
 # Validación por experimentación
 <div align="center">
 
-## Simulación primera etapa (Llenado muy bajo)
+## Validación experimental primera etapa (Llenado muy bajo)
 
 ![image](https://user-images.githubusercontent.com/71296301/199884788-269780f8-0a8a-4f75-89c5-0eb44ae0da6a.png)
 
@@ -211,7 +211,7 @@ La siguiente imagen representa lo que ocurre cuando el operario desactiva la ala
 
 <div align="center">
 
-## Simulación segunda etapa (Llenado correcto)
+## Validación experimental segunda etapa (Llenado correcto)
 
 ![image](https://user-images.githubusercontent.com/71296301/199885880-0c7a0173-2196-40cf-92e5-412485a3aa77.png)
 
@@ -219,7 +219,7 @@ La siguiente imagen representa lo que ocurre cuando el operario desactiva la ala
 
 <div align="center">
 
-## Simulación tercer etapa (Llenado alto)
+## Validación experimental tercer etapa (Llenado alto)
 
 ![image](https://user-images.githubusercontent.com/71296301/199886546-1185e872-5eab-4a50-a023-84e21774ba88.png)
 
@@ -227,12 +227,10 @@ La siguiente imagen representa lo que ocurre cuando el operario desactiva la ala
 
 <div align="center">
 
-## Simulación cuarta etapa (Llenado muy alto)
-
-![image](https://user-images.githubusercontent.com/71296301/199886216-76052f3d-d9b4-413c-a1bd-f488b8841913.png)
+## Validación experimental cuarta etapa (Llenado muy alto)
 
 </div>
-
+Dado que, cuando el circuito alcanza el nivel de desbordamiento, los requerimientos piden que se encienda una alarma sonora, dado que no puede ejemplificarse en la wiki, se subió un vídeo evidenciado las diferentes etapas de llenado de tanque de agua.
 ## Video de la validación por experimentación
 https://youtu.be/JdQAlXfhydE
 # Retos
