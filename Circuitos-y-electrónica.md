@@ -205,7 +205,7 @@ La siguiente imagen representa lo que ocurre cuando el operario desactiva la ala
 
 ## Validación experimental primera etapa (Llenado muy bajo)
 
-![image](https://user-images.githubusercontent.com/71296301/199884788-269780f8-0a8a-4f75-89c5-0eb44ae0da6a.png)
+![WhatsApp Image 2022-11-03 at 11 41 58 PM](https://user-images.githubusercontent.com/71296301/199890682-a0b055bd-fb67-4808-991e-3d4aafe39cf6.jpeg)
 
 </div>
 
@@ -213,7 +213,7 @@ La siguiente imagen representa lo que ocurre cuando el operario desactiva la ala
 
 ## Validación experimental segunda etapa (Llenado correcto)
 
-![image](https://user-images.githubusercontent.com/71296301/199885880-0c7a0173-2196-40cf-92e5-412485a3aa77.png)
+![WhatsApp Image 2022-11-03 at 11 42 13 PM](https://user-images.githubusercontent.com/71296301/199890720-88663fcf-cd87-4787-9602-675b3940ec84.jpeg)
 
 </div>
 
@@ -221,7 +221,7 @@ La siguiente imagen representa lo que ocurre cuando el operario desactiva la ala
 
 ## Validación experimental tercer etapa (Llenado alto)
 
-![image](https://user-images.githubusercontent.com/71296301/199886546-1185e872-5eab-4a50-a023-84e21774ba88.png)
+![WhatsApp Image 2022-11-03 at 11 42 30 PM](https://user-images.githubusercontent.com/71296301/199890775-b4672ca7-e124-4834-8a54-e6b8b4d85378.jpeg)
 
 </div>
 
