@@ -27,6 +27,7 @@ Las referencias implementadas fueron las siguientes:
 * Leds RGB.
 * Diodo Zener de 1 watt.
 * Resistencias con valores de: 
+> * 20 ohmnios.
 > * 200 ohmnios.
 > * 220 ohmnios.
 > * 400 ohmnios.
