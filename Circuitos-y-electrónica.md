@@ -230,6 +230,7 @@ La siguiente imagen representa lo que ocurre cuando el operario desactiva la ala
 ## Validación experimental cuarta etapa (Llenado muy alto)
 
 </div>
+
 Dado que, cuando el circuito alcanza el nivel de desbordamiento, los requerimientos piden que se encienda una alarma sonora, dado que no puede ejemplificarse en la wiki, se subió un vídeo evidenciado las diferentes etapas de llenado de tanque de agua.
 ## Video de la validación por experimentación
 https://youtu.be/JdQAlXfhydE
