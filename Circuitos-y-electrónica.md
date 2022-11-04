@@ -34,41 +34,6 @@ Las referencias implementadas fueron las siguientes:
 > * 1.6k ohmnios.
 > * 39k ohmnios.
 
-## Explicación de conceptos:
-### Diodo Zener 
-* Implementado en la solución como regulador de voltaje. Conocido como un diodo de ruptura. Dispositivo semiconductor altamente dopado (Ofrece poca resistencia al movimiento de la carga eléctrica), el cual permite que la corriente fluya tanto en dirección directa como inversa (En caso que el voltaje es mayor a la tensión de Zener o tensión de ruptura. Una vez se alcanza la tensión de ruptura empieza a conducir corriente y funciona en modo de polarización inversa [2].
-### Tensión Zener 
-Aplicando la polarización inversa, cuando la tensión se acerca a la tensión Zener, el campo eléctrico de agotamiento se hace fuerte para sacar los electrones de su banda de valencia. Al aplicar un aumento en la ruptura de tensión se produce un rápido incremento en la corriente eléctrica. [3]
-### Transistores npn: 
-* El transistor es un tipo de dispositivo electrónico semiconductor que opera sobre un flujo de corriente, modifica una señal de salida en respuesta a una entrada, entre sus usos más comunes se encuentra el amplificador, conmutador, oscilador o rectificador de señal. [4]
-* Es compuesto por 3 elementos: base, colector y emisor. La base es la que media entre el emisor (Por donde entra la corriente) y el colector (Por donde sale la corriente).
-* El transistor de unión bipolar (BJT) NPN está compuesto por tres regiones semi-conductoras, es decir, 3 pines de conexión. Tiene la función de ser un interruptor eléctrico o un amplificador. En este transistor, el flujo de corriente va desde el terminal emisor al terminal colector, formado con 2 capas de material tipo P (Posee átomos de impurezas que permiten la formación de hueco). Y tipo N ( posee átomos de impurezas que permiten la aparición de electrones). [5]
-* La función del transistor es la de automatizar el paso de corriente y alimentación de los leds, ya que, mientras no se le proporciona un voltaje a la terminal de la base, su función es bloquear el flujo de corriente. Si se le proporciona un voltaje permite el flujo de corriente, por lo que las luces se encienden [6].
-* Para la implementación del diseño, al aplicar agua, mientras esta llegue a cada nivel en específico, funciona como un sensor que da una señal de voltaje y permite que fluya la corriente por el transistor.
-* Al terminal de la base hay que aplicarle por lo menos 0.7 voltios para que el transistor permita el flujo de corriente.
-* A diferencia del transistor tipo PNP, La corriente que va entrando al transistor se acumula, es decir, si del colector de entran 20 miliamperios y de la base le entran 5 miliamperios, la corriente en el emisor va a ser de 25 miliamperios [6].
-* Para entender el funcionamiento de un transistor NPN, se puede hacer una analogía con el paso de corriente de agua en una tubería, donde el flujo del agua es controlado por una compuerta giratoria, y entre más se abra la compuerta, más agua va a fluir. Además, se necesita una cierta cantidad de agua para forzar la apertura de la compuerta, cuanta más agua fluya en la tubería, más se abre la compuerta y permita que más agua fluya en la tubería principal.
-### Transistor negador:
-* Como se ha evidenciado en el uso de compuertas lógicas, las compuertas not se encargan de invertir una señal de salida, comportamiento que se explica a continuación:
-<div align="center">
-
-![image](https://user-images.githubusercontent.com/71296301/199623133-82f583e3-620a-4f0f-ab5c-63d52ceee5fb.png)
-
-</div>
-
-* Dado el diseño ingenieril realizado para el circuito, se llevó a cabo la implementación de un transistor negador. Así como las compuertas lógicas, la salida del transistor es la negación de la señal que entra al dispositivo.
-* Durante la etapa de diseño de la solución, el transistor negador se implementó como un método de verificación que asegura que, la luz indicadora de cada nivel de agua solo se va a encender si se encuentra en dicho nivel, es decir, no habrá otra luz encendida a excepción del led indicador del nivel del agua en ese periodo de tiempo.
-
-<div align="center">
-
-![Transistor not](https://user-images.githubusercontent.com/71296301/199625150-49ecd8a2-caeb-4b9a-873e-9d8c1a0ce3b1.SVG)
-
-</div>
-
-### Electrolitos
-Cualquier sustancia que contiene en su composición iones libres, capaz de conducir la electricidad. Esto quiere decir que, para que una disolución sea conductora de electricidad es necesario la presencia de iones. Aquellas sustancias que en disolución se disocian formando iones conducen electricidad y se denominan electrolitos [7].
-
-Los iones formados por las disoluciones poseen una capacidad para moverse y transportar electricidad. La conductividad eléctrica de un electrolito es la capacidad que tiene este para transmitir corriente eléctrica. Cabe mencionar que, para el diseño ingenieril de la solución, y generar conductividad en el agua usada en el proyecto, se mezcló agua con sal.
 # Etapas de diseño de la solución
 El diseño ingenieril planteado se implementó en base a que el funcionamiento de los indicadores del nivel del agua (LEDs) se enciendan mientras se encuentren en el nivel de agua específico, es decir, solo permanecerá encendido el indicador del nivel correspondiente.
 Para la etapa de diseño, se llevó a cabo 3 procesos:
@@ -137,8 +102,43 @@ Durante el nivel de llenado de líquidos muy alto, los requerimientos solicitan 
 
 </div>
 
-# Desarrollo e implementación del prototipo funcional
 # Desarrollo teórico del circuito propuesto
+## Explicación de conceptos:
+### Diodo Zener 
+* Implementado en la solución como regulador de voltaje. Conocido como un diodo de ruptura. Dispositivo semiconductor altamente dopado (Ofrece poca resistencia al movimiento de la carga eléctrica), el cual permite que la corriente fluya tanto en dirección directa como inversa (En caso que el voltaje es mayor a la tensión de Zener o tensión de ruptura. Una vez se alcanza la tensión de ruptura empieza a conducir corriente y funciona en modo de polarización inversa [2].
+### Tensión Zener 
+Aplicando la polarización inversa, cuando la tensión se acerca a la tensión Zener, el campo eléctrico de agotamiento se hace fuerte para sacar los electrones de su banda de valencia. Al aplicar un aumento en la ruptura de tensión se produce un rápido incremento en la corriente eléctrica. [3]
+### Transistores npn: 
+* El transistor es un tipo de dispositivo electrónico semiconductor que opera sobre un flujo de corriente, modifica una señal de salida en respuesta a una entrada, entre sus usos más comunes se encuentra el amplificador, conmutador, oscilador o rectificador de señal. [4]
+* Es compuesto por 3 elementos: base, colector y emisor. La base es la que media entre el emisor (Por donde entra la corriente) y el colector (Por donde sale la corriente).
+* El transistor de unión bipolar (BJT) NPN está compuesto por tres regiones semi-conductoras, es decir, 3 pines de conexión. Tiene la función de ser un interruptor eléctrico o un amplificador. En este transistor, el flujo de corriente va desde el terminal emisor al terminal colector, formado con 2 capas de material tipo P (Posee átomos de impurezas que permiten la formación de hueco). Y tipo N ( posee átomos de impurezas que permiten la aparición de electrones). [5]
+* La función del transistor es la de automatizar el paso de corriente y alimentación de los leds, ya que, mientras no se le proporciona un voltaje a la terminal de la base, su función es bloquear el flujo de corriente. Si se le proporciona un voltaje permite el flujo de corriente, por lo que las luces se encienden [6].
+* Para la implementación del diseño, al aplicar agua, mientras esta llegue a cada nivel en específico, funciona como un sensor que da una señal de voltaje y permite que fluya la corriente por el transistor.
+* Al terminal de la base hay que aplicarle por lo menos 0.7 voltios para que el transistor permita el flujo de corriente.
+* A diferencia del transistor tipo PNP, La corriente que va entrando al transistor se acumula, es decir, si del colector de entran 20 miliamperios y de la base le entran 5 miliamperios, la corriente en el emisor va a ser de 25 miliamperios [6].
+* Para entender el funcionamiento de un transistor NPN, se puede hacer una analogía con el paso de corriente de agua en una tubería, donde el flujo del agua es controlado por una compuerta giratoria, y entre más se abra la compuerta, más agua va a fluir. Además, se necesita una cierta cantidad de agua para forzar la apertura de la compuerta, cuanta más agua fluya en la tubería, más se abre la compuerta y permita que más agua fluya en la tubería principal.
+### Transistor negador:
+* Como se ha evidenciado en el uso de compuertas lógicas, las compuertas not se encargan de invertir una señal de salida, comportamiento que se explica a continuación:
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/71296301/199623133-82f583e3-620a-4f0f-ab5c-63d52ceee5fb.png)
+
+</div>
+
+* Dado el diseño ingenieril realizado para el circuito, se llevó a cabo la implementación de un transistor negador. Así como las compuertas lógicas, la salida del transistor es la negación de la señal que entra al dispositivo.
+* Durante la etapa de diseño de la solución, el transistor negador se implementó como un método de verificación que asegura que, la luz indicadora de cada nivel de agua solo se va a encender si se encuentra en dicho nivel, es decir, no habrá otra luz encendida a excepción del led indicador del nivel del agua en ese periodo de tiempo.
+
+<div align="center">
+
+![Transistor not](https://user-images.githubusercontent.com/71296301/199625150-49ecd8a2-caeb-4b9a-873e-9d8c1a0ce3b1.SVG)
+
+</div>
+
+### Electrolitos
+Cualquier sustancia que contiene en su composición iones libres, capaz de conducir la electricidad. Esto quiere decir que, para que una disolución sea conductora de electricidad es necesario la presencia de iones. Aquellas sustancias que en disolución se disocian formando iones conducen electricidad y se denominan electrolitos [7].
+
+Los iones formados por las disoluciones poseen una capacidad para moverse y transportar electricidad. La conductividad eléctrica de un electrolito es la capacidad que tiene este para transmitir corriente eléctrica. Cabe mencionar que, para el diseño ingenieril de la solución, y generar conductividad en el agua usada en el proyecto, se mezcló agua con sal.
+
 # Validación por simulación
 
 <div align="center">
@@ -233,7 +233,8 @@ La siguiente imagen representa lo que ocurre cuando el operario desactiva la ala
 
 Dado que, cuando el circuito alcanza el nivel de desbordamiento, los requerimientos piden que se encienda una alarma sonora, dado que no puede ejemplificarse en la wiki, se subió un vídeo evidenciado las diferentes etapas de llenado de tanque de agua.
 ## Video de la validación por experimentación
-https://youtu.be/JdQAlXfhydE
+Implementación física del circuito:
+https://youtu.be/9O3UogE7N7I
 # Retos
 * Uno de los retos presentados a lo largo del planteamiento de la solución fue el proceso de reconocimiento del nivel de agua en el vaso; para esto, se llevó a cabo la implementación de agua con electrolitos para permitir conductividad, para facilitar el reconocimiento del nivel del agua en el circuito.
 * Caída de la fuente a lo largo del circuito: Debido a que hay muchos elementos que quedan cerrados en el sistema, se presentaba una caída de corriente que hacía que el buzzer no sonara.
