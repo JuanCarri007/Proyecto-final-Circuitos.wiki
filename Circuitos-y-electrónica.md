@@ -201,6 +201,38 @@ Para la validación por simulación del circuito funcional, la quinta etapa cons
 
 La siguiente imagen representa lo que ocurre cuando el operario desactiva la alarma sonora, en el caso de la simulación, el led blanco deja de estar encendido una vez entra una señal al transistor negador encargado de controlar las señales que recibe la alarma. Como se puede evidenciar, todos los interruptores están permitiendo el flujo de la corriente.
 # Validación por experimentación
+<div align="center">
+
+## Simulación primera etapa (Llenado muy bajo)
+
+![image](https://user-images.githubusercontent.com/71296301/199884788-269780f8-0a8a-4f75-89c5-0eb44ae0da6a.png)
+
+</div>
+
+<div align="center">
+
+## Simulación segunda etapa (Llenado correcto)
+
+![image](https://user-images.githubusercontent.com/71296301/199885880-0c7a0173-2196-40cf-92e5-412485a3aa77.png)
+
+</div>
+
+<div align="center">
+
+## Simulación tercer etapa (Llenado alto)
+
+![image](https://user-images.githubusercontent.com/71296301/199886546-1185e872-5eab-4a50-a023-84e21774ba88.png)
+
+</div>
+
+<div align="center">
+
+## Simulación cuarta etapa (Llenado muy alto)
+
+![image](https://user-images.githubusercontent.com/71296301/199886216-76052f3d-d9b4-413c-a1bd-f488b8841913.png)
+
+</div>
+
 ## Video de la validación por experimentación
 https://youtu.be/JdQAlXfhydE
 # Retos
