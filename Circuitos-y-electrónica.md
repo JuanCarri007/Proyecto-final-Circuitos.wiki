@@ -238,6 +238,11 @@ https://youtu.be/JdQAlXfhydE
 * Uno de los retos presentados a lo largo del planteamiento de la solución fue el proceso de reconocimiento del nivel de agua en el vaso; para esto, se llevó a cabo la implementación de agua con electrolitos para permitir conductividad, para facilitar el reconocimiento del nivel del agua en el circuito.
 * Caída de la fuente a lo largo del circuito: Debido a que hay muchos elementos que quedan cerrados en el sistema, se presentaba una caída de corriente que hacía que el buzzer no sonara.
 # Conclusiones
+Durante el proceso de diseño de la solución del proyecto final de Circuitos y Electrónica, se llegó a las siguientes conclusiones:
+* La implementación de transistores es muy útil hoy en día ya que poseen usos muy variados, como se pudo evidenciar en el proceso del proyecto final, ya que trabajó como interruptor que permitía el flujo de corriente en los indicadores.
+* Así mismo, se pudo demostrar la eficiencia del uso de transistores durante el proceso de paso y bloqueo de corriente y alimentación.
+* Por otra parte, se demostró que es posible realizar una correcta implementación de transistores tipo NPN para la elaboración de circuitos eléctricos que funcionen como conmutadores.
+* Por último, se evidenció que es posible realizar con éxito la simulación y experimentación de un indicador del nivel de líquidos en tanques.
 # Referencias
 * [1] J.M.A López King, "Proyecto final - Circuitos y electrónica".
 * [2] J. Bismarks. (2022, 9 abril). "Qué es un Diodo Zener? Aplicaciones y Funcionamiento". Electrónica Online. https://electronicaonline.net/componentes-electronicos/diodo/diodo-zener/.
