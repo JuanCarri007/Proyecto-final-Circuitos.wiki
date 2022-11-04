@@ -199,7 +199,7 @@ La siguiente imagen representa lo que ocurre cuando el operario desactiva la ala
 # Validación por experimentación
 # Retos
 * Uno de los retos presentados a lo largo del planteamiento de la solución fue el proceso de reconocimiento del nivel de agua en el vaso; para esto, se llevó a cabo la implementación de agua con electrolitos para permitir conductividad, para facilitar el reconocimiento del nivel del agua en el circuito.
-
+* Caída de la fuente a lo largo del circuito: Debido a que hay muchos elementos que quedan cerrados en el sistema, se presentaba una caída de corriente que hacía que el buzzer no sonara.
 # Conclusiones
 # Referencias
 * [1] J.M.A López King, "Proyecto final - Circuitos y electrónica".
