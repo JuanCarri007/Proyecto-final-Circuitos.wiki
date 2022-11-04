@@ -47,7 +47,8 @@ Durante la elaboración del prototipo simulado en la suite Proteus, durante el d
 
 ## Diagrama circuito completo
 
-![Todo](https://user-images.githubusercontent.com/71296301/199371461-f8fb9922-cfa4-4d31-972f-32807d102f88.SVG)
+![Final proyect pdsprj](https://user-images.githubusercontent.com/71296301/199895394-debebf50-c890-49f0-a03e-e4c927a5db90.SVG)
+
 </div>
 
 <div align="center">
@@ -145,7 +146,7 @@ Los iones formados por las disoluciones poseen una capacidad para moverse y tran
 
 ## Simulación primer etapa (Tanque totalmente vacío)
 
-![image](https://user-images.githubusercontent.com/71296301/199392951-65a86f76-479f-44f1-b790-cf36885767af.png)
+![image](https://user-images.githubusercontent.com/71296301/199895590-b56fc694-5c36-448d-bd91-42379cc0d9d8.png)
 
 </div>
 
@@ -155,7 +156,7 @@ Para la validación por simulación del circuito funcional, la primer etapa cons
 
 ## Simulación segunda etapa (Llenado muy bajo)
 
-![image](https://user-images.githubusercontent.com/71296301/199394052-b5fea52c-d0fe-45a6-820b-9e58d54b6ff2.png)
+![image](https://user-images.githubusercontent.com/71296301/199895659-c447b754-415a-4f6b-89e3-2e18edc5c733.png)
 
 </div>
 
@@ -165,7 +166,7 @@ Para la validación por simulación del circuito funcional, la segunda etapa con
 
 ## Simulación tercer etapa (Llenado correcto)
 
-![image](https://user-images.githubusercontent.com/71296301/199393674-6b874ef1-1ad3-4c50-b751-a4cd28b00d15.png)
+![image](https://user-images.githubusercontent.com/71296301/199895698-cd30f9c4-dced-404a-bac7-de33e9d0320c.png)
 
 </div>
 
@@ -175,7 +176,7 @@ Para la validación por simulación del circuito funcional, la tercera etapa con
 
 ## Simulación cuarta etapa (Llenado alto)
 
-![image](https://user-images.githubusercontent.com/71296301/199394422-2263b11f-8d04-49e4-bef3-07679e35baee.png)
+![image](https://user-images.githubusercontent.com/71296301/199895732-f3cc93f7-ba89-4108-a34a-ca5e8c805886.png)
 
 </div>
 
@@ -185,7 +186,7 @@ Para la validación por simulación del circuito funcional, la cuarta etapa cons
 
 ## Simulación quinta etapa (Llenado muy alto)
 
-![image](https://user-images.githubusercontent.com/71296301/199394861-aa4cae14-3f6a-4364-b025-56eeeb21f861.png)
+![image](https://user-images.githubusercontent.com/71296301/199895765-9ecda0f4-a97e-4fa3-ac00-3f91a3a55065.png)
 
 </div>
 
@@ -195,7 +196,7 @@ Para la validación por simulación del circuito funcional, la quinta etapa cons
 
 ## Evidencia de alarma desactivada por el operario
 
-![image](https://user-images.githubusercontent.com/71296301/199395805-905e8a2a-4e3b-4056-9c88-0b25129e5c18.png)
+![image](https://user-images.githubusercontent.com/71296301/199895818-ae10371e-0f4f-4435-83a6-8832967c69bd.png)
 
 </div>
 
